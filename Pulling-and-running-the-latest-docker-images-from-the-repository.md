@@ -1,7 +1,14 @@
-When Docker is installed, pulling and running the docker images is trivial:
+When Docker is installed, execution of the JobManager is easy!
+
+First, pull the image from docker:
 
     docker pull djbnjack/jmdocker
+
+Then, run the image (interactively):
+
     docker run --net=host --name="jobmanager" --rm=true -it djbnjack/jmdocker
+
+What the parameters do here:
 
 * `--net=host` is there so we do not have mess with containing networking (yet).
 * `--name="jobmanager"` gives the running container a friendly name (optional).
