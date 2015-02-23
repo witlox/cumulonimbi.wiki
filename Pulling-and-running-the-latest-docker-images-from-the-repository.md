@@ -15,4 +15,7 @@ What the parameters do here:
 * `--rm=true` deletes the running container when it is shut down.
 * `-it` runs the container interactively.
 
+To run the docker on the background (for the mongobase or tests):
 
+    sudo docker run -d --net=host --name="mongodb" djbnjack/mongobase
+   
